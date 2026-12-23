@@ -7,7 +7,7 @@ terraform {
   }
 }
 
-resource "docker_container" "nginx" {
+resource "docker_container" "web" {
   name  = "terraform-nginx"
   image = "nginx:latest"
 }
