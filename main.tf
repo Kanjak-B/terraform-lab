@@ -7,7 +7,12 @@ terraform {
   }
 }
 
+# Variables
+variable "image_name" {
+  type       = string
+  default    = "nginx:latest"
+}
 resource "docker_container" "web" {
   name  = "terraform-nginx"
-  image = "nginx:latest"
+  image = var.image_name
 }
