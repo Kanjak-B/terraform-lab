@@ -10,12 +10,6 @@ environment = {
   prod = "production"
 }
 
-services = [
-  "frontend",
-  "api",
-  "database",
-]
-
 servers = [
   "web",
   "db",

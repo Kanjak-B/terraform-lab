@@ -1,0 +1,183 @@
+{
+  "version": 4,
+  "terraform_version": "1.17.2",
+  "serial": 53,
+  "lineage": "9ff7505c-97ca-b056-fc65-546e3a04cff6",
+  "outputs": {
+    "my_allowed_ports": {
+      "value": {
+        "external": 8080,
+        "internal": 80
+      },
+      "type": [
+        "map",
+        "number"
+      ]
+    },
+    "my_environment": {
+      "value": "development",
+      "type": "string"
+    }
+  },
+  "resources": [
+    {
+      "mode": "managed",
+      "type": "docker_container",
+      "name": "web",
+      "provider": "provider[\"registry.terraform.io/kreuzwerker/docker\"]",
+      "instances": [
+        {
+          "schema_version": 2,
+          "attributes": {
+            "attach": false,
+            "bridge": "",
+            "capabilities": [],
+            "cgroup_parent": null,
+            "cgroupns_mode": null,
+            "command": [
+              "nginx",
+              "-g",
+              "daemon off;"
+            ],
+            "container_logs": null,
+            "container_read_refresh_timeout_milliseconds": 15000,
+            "cpu_period": null,
+            "cpu_quota": null,
+            "cpu_set": "",
+            "cpu_shares": 0,
+            "cpus": null,
+            "destroy_grace_seconds": null,
+            "devices": [],
+            "dns": [],
+            "dns_opts": [],
+            "dns_search": [],
+            "domainname": "",
+            "entrypoint": [
+              "/docker-entrypoint.sh"
+            ],
+            "env": [
+              "ENVIRONMENT=development"
+            ],
+            "exit_code": null,
+            "gpus": null,
+            "group_add": [],
+            "healthcheck": [],
+            "host": [],
+            "hostname": "10c8c597d9b3",
+            "id": "10c8c597d9b37e8d20726813525e976828b120232022f2de404a9b35f1ad5770",
+            "image": "nginx:latest",
+            "init": false,
+            "ipc_mode": "private",
+            "labels": [],
+            "log_driver": "json-file",
+            "log_opts": {},
+            "logs": false,
+            "max_retry_count": 0,
+            "memory": 0,
+            "memory_reservation": 0,
+            "memory_swap": 0,
+            "mounts": [],
+            "must_run": true,
+            "name": "terraform-nginx",
+            "network_data": [
+              {
+                "gateway": "172.17.0.1",
+                "global_ipv6_address": "",
+                "global_ipv6_prefix_length": 0,
+                "ip_address": "172.17.0.2",
+                "ip_prefix_length": 16,
+                "ipv6_gateway": "",
+                "mac_address": "e6:a0:ec:0e:3f:15",
+                "network_name": "bridge"
+              }
+            ],
+            "network_mode": "bridge",
+            "networks_advanced": [],
+            "pid_mode": "",
+            "ports": [
+              {
+                "external": 8080,
+                "internal": 80,
+                "ip": "0.0.0.0",
+                "protocol": "tcp"
+              }
+            ],
+            "privileged": false,
+            "publish_all_ports": false,
+            "read_only": false,
+            "remove_volumes": true,
+            "restart": "no",
+            "rm": false,
+            "runtime": "runc",
+            "security_opts": [],
+            "shm_size": 64,
+            "start": true,
+            "stdin_open": false,
+            "stop_signal": "SIGQUIT",
+            "stop_timeout": 0,
+            "storage_opts": {},
+            "sysctls": {},
+            "tmpfs": {},
+            "tty": false,
+            "ulimit": [],
+            "upload": [],
+            "user": "",
+            "userns_mode": "",
+            "volumes": [],
+            "wait": false,
+            "wait_timeout": 60,
+            "working_dir": ""
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0,
+          "private": "eyJzY2hlbWFfdmVyc2lvbiI6IjIifQ=="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "null_resource",
+      "name": "server",
+      "provider": "provider[\"registry.terraform.io/hashicorp/null\"]",
+      "instances": [
+        {
+          "index_key": "db",
+          "schema_version": 0,
+          "attributes": {
+            "id": "1520245336993856996",
+            "triggers": {
+              "name": "db"
+            }
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0
+        },
+        {
+          "index_key": 2,
+          "schema_version": 0,
+          "attributes": {
+            "id": "6683915075541521341",
+            "triggers": {
+              "name": "api"
+            }
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0
+        },
+        {
+          "index_key": "web",
+          "schema_version": 0,
+          "attributes": {
+            "id": "6226299789324204976",
+            "triggers": {
+              "name": "web"
+            }
+          },
+          "sensitive_attributes": [],
+          "identity_schema_version": 0
+        }
+      ]
+    }
+  ],
+  "check_results": null
+}

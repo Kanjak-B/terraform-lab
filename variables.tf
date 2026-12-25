@@ -11,10 +11,6 @@ variable "environment" {
   type       = map(string)
 }
 
-variable "services" {
-  type = set(string)
-}
-
 variable "servers" {
   type = list(string)
 }

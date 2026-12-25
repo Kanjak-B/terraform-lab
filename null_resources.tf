@@ -1,15 +1,7 @@
-resource "null_resource" "service" {
-  for_each = var.services
+resource "null_resource" "server" {
+  for_each = toset(var.servers)
 
   triggers = {
     name = each.value
-  }
-}
-
-resource "null_resource" "server" {
-  count = length(var.servers)
-
-  triggers = {
-    name = var.servers[count.index]
   }
 }
