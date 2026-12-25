@@ -12,7 +12,11 @@ resource "docker_container" "web" {
   image = var.image_name
 
   ports {
-    internal = var.allowed_ports[0]
-    external = var.allowed_ports[2]
+    internal = var.allowed_ports["internal"]
+    external = var.allowed_ports["external"]
   }
+
+  env = [
+    "ENVIRONMENT=${var.environment["dev"]}"
+  ]
 }

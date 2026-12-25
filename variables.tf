@@ -4,5 +4,9 @@ variable "image_name" {
 }
 
 variable "allowed_ports" {
-  type       = list(number)
+  type       = map(number)
+}
+
+variable "environment" {
+  type       = map(string)
 }
