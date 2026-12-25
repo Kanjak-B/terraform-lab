@@ -1,5 +1,4 @@
 # Definir les valeurs des variables
 
-environment = "dev"
 image_name = "nginx:latest"
-container_port = 80
+allowed_ports = [80, 443, 8080]
