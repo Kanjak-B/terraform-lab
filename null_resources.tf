@@ -13,3 +13,11 @@ resource "null_resource" "production_only" {
     environment = var.environment
   }
 }
+
+resource "null_resource" "database" {
+  for_each = var.enable_database ? toset(["database"]) : toset([])
+
+  triggers = {
+    name = each.value
+  }
+}

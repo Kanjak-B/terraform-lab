@@ -14,3 +14,7 @@ variable "environment" {
 variable "servers" {
   type = list(string)
 }
+
+variable "enable_database" {
+  type = bool
+}

@@ -13,3 +13,5 @@ servers = [
   "db",
   "api"
 ]
+
+enable_database = true
