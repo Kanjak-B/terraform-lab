@@ -10,3 +10,7 @@ variable "allowed_ports" {
 variable "environment" {
   type       = map(string)
 }
+
+variable "services" {
+  type = list(string)
+}

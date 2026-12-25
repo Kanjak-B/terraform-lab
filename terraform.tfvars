@@ -9,3 +9,10 @@ environment = {
   dev = "development"
   prod = "production"
 }
+
+services = [
+  "frontend",
+  "backend",
+  "database",
+  "frontend"
+]
