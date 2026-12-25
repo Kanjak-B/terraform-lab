@@ -17,6 +17,10 @@ variable "container_port" {
   type       = number
   default    = 80
 }
+
+variable "environment" {
+  type       = string
+}
 resource "docker_container" "web" {
   name  = "terraform-nginx"
   image = var.image_name
@@ -24,4 +28,7 @@ resource "docker_container" "web" {
     internal = var.container_port
     external = var.container_port
   }
+  env = [
+    "ENV=${var.environment}"
+  ]
 }
