@@ -12,6 +12,6 @@ environment = {
 
 services = [
   "frontend",
-  "backend",
+  "api",
   "database",
 ]
