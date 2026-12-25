@@ -7,15 +7,13 @@ terraform {
   }
 }
 
-# Variables
+# Declarations des variables
 variable "image_name" {
   type       = string
-  default    = "nginx:latest"
 }
 
 variable "container_port" {
   type       = number
-  default    = 80
 }
 
 variable "environment" {
