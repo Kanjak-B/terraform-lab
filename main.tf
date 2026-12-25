@@ -15,8 +15,4 @@ resource "docker_container" "web" {
     internal = var.allowed_ports["internal"]
     external = var.allowed_ports["external"]
   }
-
-  env = [
-    "ENVIRONMENT=${var.environment["dev"]}"
-  ]
 }

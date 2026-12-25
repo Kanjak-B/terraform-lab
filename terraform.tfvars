@@ -5,10 +5,8 @@ allowed_ports = {
   internal = 80
   external = 8080
 }
-environment = {
-  dev = "development"
-  prod = "production"
-}
+
+environment = "prod"
 
 servers = [
   "web",

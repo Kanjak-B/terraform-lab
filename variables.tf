@@ -8,7 +8,7 @@ variable "allowed_ports" {
 }
 
 variable "environment" {
-  type       = map(string)
+  type = string
 }
 
 variable "servers" {
