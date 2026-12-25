@@ -15,3 +15,9 @@ services = [
   "api",
   "database",
 ]
+
+servers = [
+  "web",
+  "db",
+  "api"
+]

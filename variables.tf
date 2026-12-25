@@ -14,3 +14,7 @@ variable "environment" {
 variable "services" {
   type = set(string)
 }
+
+variable "servers" {
+  type = list(string)
+}
