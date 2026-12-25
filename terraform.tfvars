@@ -14,5 +14,4 @@ services = [
   "frontend",
   "backend",
   "database",
-  "frontend"
 ]

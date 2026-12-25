@@ -12,5 +12,5 @@ variable "environment" {
 }
 
 variable "services" {
-  type = list(string)
+  type = set(string)
 }
